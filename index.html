@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RIGAVA | Despacho Arquitectónico en Tuxtla Gutiérrez</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --gold: #c9a35c;
+    --dark: #0c0c0c;
+    --gray: #1a1a1a;
+}
+
+* {margin:0; padding:0; box-sizing:border-box;}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--dark);
+    color:#fff;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: transparent;
+    transition: 0.3s;
+}
+
+header.scrolled {background: rgba(0,0,0,0.9);} 
+
+header img {height:55px;}
+
+nav ul {display:flex; gap:30px; list-style:none;}
+
+.hero {
+    height:100vh;	
+    background: url('render1.jpg') center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    padding:0 80px;
+}
+
+.hero h1 {
+    font-family:'Playfair Display', serif;
+    font-size:60px;
+    max-width:600px;
+}
+
+section {padding:100px 80px;}
+
+.grid {
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px,1fr));
+}
+
+.project {position:relative; overflow:hidden;}
+.project img {width:100%; height:100%; object-fit:cover; transition:0.5s;}
+.project:hover img {transform:scale(1.05);} 
+.project span {
+    position:absolute;
+    bottom:20px;
+    left:20px;
+    background:rgba(0,0,0,0.6);
+    padding:5px 10px;
+}
+
+.block {
+    background: var(--gray);
+    padding:30px;
+    border-left:3px solid var(--gold);
+    margin-bottom:20px;
+}
+
+.contact {display:flex; flex-direction:column; gap:10px;}
+
+footer {padding:30px; text-align:center; background:#000;}
+</style>
+</head>
+
+<body>
+
+<header id="header">
+    <img src="logo.png">
+    <nav>
+        <ul>
+            <li>Inicio</li>
+            <li>Proyectos</li>
+            <li>Servicios</li>
+            <li>Contacto</li>
+        </ul>
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Arquitectura que define espacios y emociones</h1>
+</div>
+
+<section>
+    <h2 style="font-family: Playfair Display;">Despacho</h2>
+    <p>RIGAVA desarrolla proyectos arquitectónicos con enfoque contemporáneo, integrando diseño, técnica y experiencia espacial.</p>
+    <br>
+    <strong>Arq. Mariana Montserrat González Zepeda</strong>
+</section>
+
+<section>
+    <h2 style="font-family: Playfair Display;">Proyectos</h2>
+    <div class="grid">
+        <div class="project">
+            <img src="render1.jpg">
+            <span>Proyecto urbano Copainalá</span>
+        </div>
+        <div class="project">
+            <img src="render2.jpg">
+            <span>Espacio público arquitectónico</span>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 style="font-family: Playfair Display;">Servicios Profesionales</h2>
+
+    <div class="block">
+        <h3>Anteproyecto Arquitectónico</h3>
+        <p>Incluye análisis del terreno, distribución, volumetría 3D y renders conceptuales.</p>
+        <strong>$3,000 – $8,000 MXN</strong>
+    </div>
+
+    <div class="block">
+        <h3>Proyecto Arquitectónico</h3>
+        <p>Plantas, cortes, fachadas, materiales, modelado 3D y renders fotorrealistas.</p>
+        <strong>$6,000 – $15,000 MXN</strong>
+    </div>
+
+    <div class="block">
+        <h3>Proyecto Ejecutivo</h3>
+        <p>Planos completos, estructura, instalaciones y detalles constructivos.</p>
+        <strong>$12,000 – $35,000 MXN</strong>
+    </div>
+
+    <div class="block">
+        <h3>Renders Arquitectónicos</h3>
+        <p>Visualización 3D profesional con iluminación y materiales realistas.</p>
+        <strong>$800 – $2,500 MXN / imagen</strong>
+    </div>
+
+    <div class="block">
+        <h3>Proyecto Urbano / Paisajismo</h3>
+        <p>Diseño de espacios públicos, vegetación y mobiliario urbano.</p>
+        <strong>$5,000 – $20,000 MXN</strong>
+    </div>
+
+    <div class="block">
+        <h3>Supervisión de Obra</h3>
+        <p>Control de calidad, visitas técnicas y asesoría en construcción.</p>
+        <strong>$1,000 – $3,000 MXN por visita</strong>
+    </div>
+
+</section>
+
+<section class="contact">
+    <h2 style="font-family: Playfair Display;">Contacto</h2>
+    <p>📧 Marianazepeda0212@gmail.com</p>
+    <p>📞 9613717803</p>
+    <p>📍 Fraccionamiento Las Águilas, Tuxtla Gutiérrez, Chiapas</p>
+</section>
+
+<footer>
+    © 2026 RIGAVA | Despacho Arquitectónico
+</footer>
+
+<script>
+window.addEventListener("scroll", function() {
+    let header = document.getElementById("header");
+    header.classList.toggle("scrolled", window.scrollY > 50);
+});
+</script>
+
+</body>
+</html>
